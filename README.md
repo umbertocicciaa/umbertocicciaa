@@ -2,7 +2,7 @@
 
 ![Visitors](https://api.visitorbadge.io/api/visitors?path=umbertocicciaa%2FREADME.md&countColor=%23263759)
 
-👋 Hello! I'm Umberto, a passionate System Development Engineer at AWS. I have experience working with various modern web technologies, contributing to enterprise-level applications, and optimizing legacy systems. I worked in the roles of Software Engineer, Fullstack Develoler and Cloud Engineer. I enjoy contributing to open source projects.
+👋 Hello! I'm Umberto, a passionate Software Engineer. I enjoy contributing to open source projects.
 
 * [RenderCV-Resume](https://umbertocicciaa.github.io/umbertodomenico-ciccia-resume/)
 <!---
@@ -87,5 +87,5 @@
 > [!IMPORTANT]
 > **Disclaimer**
 >
-> I currently work as a System Engineer at **Amazon Web Services (AWS)**. Unless explicitly stated otherwise, all open source contributions, repositories, pull requests, articles, and opinions published on this profile are my own personal work and are created outside the scope of my employment. They do not represent the views, positions, or official work of Amazon or AWS.
+> I currently work as a Systems Development Engineer at **Amazon Web Services (AWS)**. Unless explicitly stated otherwise, all open source contributions, repositories, pull requests, articles, and opinions published on this profile are my own personal work and are created outside the scope of my employment. They do not represent the views, positions, or official work of Amazon or AWS.
 -->
