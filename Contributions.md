@@ -23,7 +23,7 @@ Logos examples
 -->
 
 ## **Jenkins**
-1. [Move ManagementLink Category to ExtensionPoint](https://github.com/jenkinsci/jenkins/pull/27083) Pending Review
+1. [Move ManagementLink Category to ExtensionPoint](https://github.com/jenkinsci/jenkins/pull/27083) Merged PR
 
 ## **AWS-CDK**
 1. [feat(pipelines): add assumeRole parameter to CodeBuildStep](https://github.com/aws/aws-cdk/pull/38285) Pending Review
