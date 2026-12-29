@@ -33,9 +33,7 @@ Logos examples
 2. [feat: add pensioni-pa-dag dataset with curated page and theme](https://github.com/dataciviclab/data-explorer/pull/159) Merged PR
 
 ## **UnicalLoveTelegram**
-1. [Improve and expand oral exam topics documentation](https://github.com/UnicalLoveTelegram/IndiceArgomentiOrale/pull/24) Merged PR
-2. [Update course materials and exam topic index](https://github.com/UnicalLoveTelegram/IndiceArgomentiOrale/pull/27) Merged PR
-3. [Enhance repository content with additional oral exam resources](https://github.com/UnicalLoveTelegram/IndiceArgomentiOrale/pull/50) Merged PR
+1. Maintainer https://github.com/UnicalLoveTelegram/IndiceArgomentiOrale
 
 ## **Visura API**
 1. [Feat add unit tests](https://github.com/zornade/visura-api/pull/14) Merged PR
