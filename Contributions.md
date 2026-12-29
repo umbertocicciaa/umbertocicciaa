@@ -1,6 +1,6 @@
 **Umberto Ciccia** - [LinkedIn](https://www.linkedin.com/in/umberto-domenico-ciccia/)
 <br>
-_Last updated: 15/Jul/2026_
+_Last updated: 29/Dec/2026_
 
 <!--
 
@@ -23,7 +23,7 @@ Logos examples
 -->
 
 ## **Jenkins**
-1. [Move ManagementLink Category to ExtensionPoint](https://github.com/jenkinsci/jenkins/pull/27083) Merged PR
+1. [[JENKINS-27993] Return useful plugin data from /pluginManager/api/json](https://github.com/jenkinsci/jenkins/pull/27083) Merged PR
 
 ## **AWS-CDK**
 1. [feat(pipelines): add assumeRole parameter to CodeBuildStep](https://github.com/aws/aws-cdk/pull/38285) Pending Review
@@ -36,3 +36,8 @@ Logos examples
 1. [Improve and expand oral exam topics documentation](https://github.com/UnicalLoveTelegram/IndiceArgomentiOrale/pull/24) Merged PR
 2. [Update course materials and exam topic index](https://github.com/UnicalLoveTelegram/IndiceArgomentiOrale/pull/27) Merged PR
 3. [Enhance repository content with additional oral exam resources](https://github.com/UnicalLoveTelegram/IndiceArgomentiOrale/pull/50) Merged PR
+
+## **Visura API**
+1. [Feat add unit tests](https://github.com/zornade/visura-api/pull/14) Merged PR
+
+
