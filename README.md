@@ -9,8 +9,6 @@
 * [Open Source Contributions](Contributions.md)
 
 
-![Metrics](/github-metrics.svg)
-
 ## Socials
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umberto-domenico-ciccia/)
@@ -88,4 +86,3 @@
 > **Disclaimer**
 >
 > I currently work as a Systems Development Engineer at **Amazon Web Services (AWS)**. Unless explicitly stated otherwise, all open source contributions, repositories, pull requests, articles, and opinions published on this profile are my own personal work and are created outside the scope of my employment. They do not represent the views, positions, or official work of Amazon or AWS.
-
