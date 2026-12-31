@@ -23,7 +23,7 @@ Logos examples
 -->
 
 ## **Jenkins**
-1. [[JENKINS-27993] Return useful plugin data from /pluginManager/api/json](https://github.com/jenkinsci/jenkins/pull/27083) Merged PR
+1. [[JENKINS-27993] Return useful plugin data from /pluginManager/api/json](https://github.com/jenkinsci/jenkins/pull/27083) Merged PR, Released in [2.593](https://github.com/jenkinsci/jenkins/releases#release-jenkins-2.593)
 
 ## **AWS-CDK**
 1. [feat(pipelines): add assumeRole parameter to CodeBuildStep](https://github.com/aws/aws-cdk/pull/38285) Pending Review
