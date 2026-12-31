@@ -4,10 +4,9 @@
 
 👋 Hello! I'm Umberto, a passionate Software Engineer. I enjoy contributing to open source projects.
 
-* [RenderCV-Resume](https://umbertocicciaa.github.io/umbertodomenico-ciccia-resume/)
-
 * [Open Source Contributions](Contributions.md)
 
+* [Resume](https://github.com/umbertocicciaa/umbertodomenico-ciccia-resume/blob/main/latex/Umberto_Domenico_Ciccia_CV.pdf)
 
 ## Socials
 
