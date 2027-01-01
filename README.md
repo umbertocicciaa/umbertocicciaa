@@ -8,6 +8,8 @@
 
 * [Resume](https://github.com/umbertocicciaa/umbertodomenico-ciccia-resume/blob/main/latex/Umberto_Domenico_Ciccia_CV.pdf)
 
+<!--
+
 ## Socials
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umberto-domenico-ciccia/)
@@ -79,6 +81,7 @@
 ![MySql](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![SqlLite](https://img.shields.io/badge/Sqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
+-->
 ---
 
 > [!IMPORTANT]
